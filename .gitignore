@@ -56,7 +56,7 @@ datasets/
 # Output / Generated Files
 # =========================
 runs/
-output_videos/
+
 results/
 
 # =========================
