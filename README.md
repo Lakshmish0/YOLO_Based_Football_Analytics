@@ -1,30 +1,69 @@
-# Football Analysis Project
+# YOLO Based Football Analytics ⚽🤖
 
-## Introduction
-The goal of this project is to detect and track players, referees, and footballs in a video using YOLO, one of the best AI object detection models available. We will also train the model to improve its performance. Additionally, we will assign players to teams based on the colors of their t-shirts using Kmeans for pixel segmentation and clustering. With this information, we can measure a team's ball acquisition percentage in a match. We will also use optical flow to measure camera movement between frames, enabling us to accurately measure a player's movement. Furthermore, we will implement perspective transformation to represent the scene's depth and perspective, allowing us to measure a player's movement in meters rather than pixels. Finally, we will calculate a player's speed and the distance covered. This project covers various concepts and addresses real-world problems, making it suitable for both beginners and experienced machine learning engineers.
+## Overview
+**YOLO Based Football Analytics** is a computer vision–driven project that analyzes football match videos using the YOLO (You Only Look Once) object detection framework. The system detects and tracks players, referees, and the football to extract meaningful match insights such as team ball possession, player movement, speed, and distance covered.
 
-![Screenshot](output_videos/screenshot.png)
+The project integrates multiple real-world computer vision techniques—including object detection, clustering, optical flow, and perspective transformation—to transform raw video footage into actionable football analytics. It is suitable for both beginners exploring sports analytics and experienced machine learning engineers working on video analysis systems.
 
-## Modules Used
-The following modules are used in this project:
-- YOLO: AI object detection model
-- Kmeans: Pixel segmentation and clustering to detect t-shirt color
-- Optical Flow: Measure camera movement
-- Perspective Transformation: Represent scene depth and perspective
-- Speed and distance calculation per player
+![Sample Output](output_videos/screenshot.png)
+
+---
+
+## Key Features
+- 🧍 **Player, Referee & Ball Detection** using YOLO
+- 🎽 **Team Assignment** based on jersey color using K-Means clustering
+- ⚽ **Ball Possession Analysis** per team
+- 🎥 **Camera Motion Estimation** using Optical Flow
+- 📐 **Perspective Transformation** to convert pixel movement into real-world distance (meters)
+- 🚀 **Player Speed & Distance Tracking**
+
+---
+
+## Techniques & Modules Used
+- **YOLO (You Only Look Once)** – Real-time object detection  
+- **K-Means Clustering** – Jersey color segmentation and team classification  
+- **Optical Flow** – Camera motion estimation between frames  
+- **Perspective Transformation** – Depth and scale correction  
+- **Motion Analytics** – Player speed and distance calculation  
+
+---
 
 ## Trained Models
-- [Trained Yolo v5](https://drive.google.com/file/d/1DC2kCygbBWUKheQ_9cFziCsYVSRw6axK/view?usp=sharing)
+- 📦 **YOLOv5 Trained Model**  
+  [Download Model](https://drive.google.com/file/d/1DC2kCygbBWUKheQ_9cFziCsYVSRw6axK/view?usp=sharing)
 
-## Sample video
--  [Sample input video](https://drive.google.com/file/d/1t6agoqggZKx6thamUuPAIdN_1zR9v9S_/view?usp=sharing)
+---
+
+## Sample Input Video
+- 🎬 **Football Match Video**  
+  [Download Sample Video](https://drive.google.com/file/d/1t6agoqggZKx6thamUuPAIdN_1zR9v9S_/view?usp=sharing)
+
+---
 
 ## Requirements
-To run this project, you need to have the following requirements installed:
+Ensure the following dependencies are installed before running the project:
+
 - Python 3.x
-- ultralytics
-- supervision
+- `ultralytics`
+- `supervision`
 - OpenCV
 - NumPy
 - Matplotlib
 - Pandas
+
+---
+
+## Use Cases
+- Football match analytics and performance tracking
+- Sports AI and computer vision research
+- Player movement and tactical analysis
+- Educational project for computer vision pipelines
+
+---
+
+## License
+This project is intended for educational and research purposes.
+
+---
+
+⭐ *If you find this project useful, consider starring the repository!*
