@@ -1,0 +1,73 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+dist/
+build/
+
+# =========================
+# Virtual Environment
+# =========================
+venv/
+env/
+.venv/
+
+# =========================
+# Jupyter Notebooks
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# OS / Editor files
+# =========================
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# =========================
+# Logs & Temp files
+# =========================
+*.log
+*.tmp
+*.temp
+
+# =========================
+# Model Weights & Artifacts
+# =========================
+*.pt
+*.onnx
+*.engine
+*.weights
+
+# =========================
+# Datasets (DO NOT COMMIT)
+# =========================
+training/
+data/
+datasets/
+
+# =========================
+# Output / Generated Files
+# =========================
+runs/
+output_videos/
+results/
+
+# =========================
+# Config & Secrets
+# =========================
+.env
+.env.*
+
+# =========================
+# Misc
+# =========================
+*.zip
+*.tar
+*.tar.gz
